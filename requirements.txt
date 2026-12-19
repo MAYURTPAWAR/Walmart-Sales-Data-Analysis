@@ -1,0 +1,5 @@
+pandas
+numpy
+PyMySQL
+SQLAlchemy
+psycopg2-binary
