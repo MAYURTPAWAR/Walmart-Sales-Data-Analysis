@@ -1,0 +1,17 @@
+# Environment and local credentials
+.env
+.env.*
+!.env.example
+.kaggle/
+kaggle.json
+*.pem
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
